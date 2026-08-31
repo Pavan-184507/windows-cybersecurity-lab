@@ -1,0 +1,6 @@
+*.exe
+*.vdi
+*.vbox
+*.vbox-prev
+Desktop.ini
+Thumbs.db
